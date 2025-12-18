@@ -1,0 +1,8 @@
+Beverage-Surface-Prediction-8
+Beverage-Surface-Prediction-13
+Beverage-Surface-Prediction-14
+real_imgs
+mv_method_files/img_data
+mv_method_files/runs
+mv_method_files/yolo11n-pose.pt
+mv_method_files/yolo11n.pt
